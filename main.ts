@@ -2,6 +2,9 @@
 // The grader runs `node /bot/main.ts`; the strategy lives in strategy.ts and the
 // protocol shim is the kit's sdk/ts/makefun-bot.ts, vendored byte for byte.
 // This variant's tuning is the parameter set below; see README.md for the idea.
+// Revision: paper-only, zero-fee entry; early-flow sniper parameters reviewed before submission.
+// Risk note: the short 180s flow window favours speed over confirmation, so the
+// tight max-hold and inactivity exits below are what bound a false early signal.
 
 import { runBot } from './vendor/makefun-bot.ts';
 import { createStrategy, DEFAULT_PARAMS } from './strategy.ts';
